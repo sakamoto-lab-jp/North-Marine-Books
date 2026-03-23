@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>North Marine Books</title>
+    <meta name="description" content="North Marine Booksは、静かな時間と本に出会うための小さな書店。新刊と古書をゆっくりと選べる場所です。">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho&display=swap" rel="stylesheet">
+    <!-- CSSリセット -->
+    <link rel="stylesheet" href="https://unpkg.com/ress@4.0.0/dist/ress.min.css">
+    <!-- CSSファイル -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-inner">
+
+            <nav class="nav-left">
+                <a href="#about">About</a>
+                <a href="#new-books">New Books</a>
+            </nav>
+
+            <h1 class="logo">
+                <a href="#">
+                    <img src="images/nmb_logo.svg" alt="North Marine Books">
+                </a>
+            </h1>
+
+            <nav class="nav-right">
+                <a href="#second-shelf">Second Shelf</a>
+                <a href="#visit">Visit</a>
+            </nav>
+
+        </div>
+
+        <!-- ハンバーガー -->
+        <button class="hamburger-button" aria-label="menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="sp-nav">
+            <a href="#about">About</a>
+            <a href="#new-books">New Books</a>
+            <a href="#second-shelf">Second Shelf</a>
+            <a href="#visit">Visit</a>
+        </nav>
+
+    </header>
+
+    <section class="hero">
+        <div class="hero-inner">
+            <img src="images/cover.jpg" alt="Books displayed on a shelf by the window">
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-inner">
+            <h2 class="section-title">About</h2>
+
+            <p class="about-text-en">
+                North Marine Books is a small independent bookshop
+                for quiet reading and unexpected encounters with books.
+            </p>
+
+            <p class="about-text-ja">
+                静かな時間の中で本と出会うための小さな書店です。
+            </p>
+
+            <div class="about-image">
+                <img src="images/about.png" alt="Bookshop interior">
+            </div>
+
+        </div>
+    </section>
+
+    <section id="new-books" class="new-books">
+        <div class="section-inner">
+
+            <h2 class="section-title">New Books</h2>
+
+            <ul class="book-list">
+
+                <li class="book-item">
+                    <img src="images/book01.png" alt="">
+                    <p class="book-title">Harbour Light Essays</p>
+                    <p class="book-author">Daniel Rowe</p>
+                </li>
+
+                <li class="book-item">
+                    <img src="images/book02.png" alt="">
+                    <p class="book-title">The Left Bank Sketchbook</p>
+                    <p class="book-author">M. Laurent</p>
+                </li>
+
+                <li class="book-item">
+                    <img src="images/book03.png" alt="">
+                    <p class="book-title">A Quiet Shelf</p>
+                    <p class="book-author">Keiko Sato</p>
+                </li>
+
+                <li class="book-item">
+                    <img src="images/book04.png" alt="">
+                    <p class="book-title">Notes from the Pier</p>
+                    <p class="book-author">Thomas Hale</p>
+                </li>
+
+            </ul>
+
+        </div>
+    </section>
+
+    <section id="second-shelf" class="second-shelf">
+        <div class="section-inner">
+
+            <h2 class="section-title">Second Shelf</h2>
+
+            <ul class="book-list">
+
+                <li class="book-item">
+                    <img src="images/book05.png" alt="">
+                    <p class="book-title">The Harbour Atlas</p>
+                    <p class="book-author">Mina Clarke</p>
+                    <p class="used-label">(USED)</p>
+                </li>
+
+                <li class="book-item">
+                    <img src="images/book06.png" alt="">
+                    <p class="book-title">Quiet Streets</p>
+                    <p class="book-author">Edward Lane</p>
+                    <p class="used-label">(USED)</p>
+                </li>
+
+                <li class="book-item">
+                    <img src="images/book07.png" alt="">
+                    <p class="book-title">Night Window Notes</p>
+                    <p class="book-author">H. Sato</p>
+                    <p class="used-label">(USED)</p>
+                </li>
+
+                <li class="book-item">
+                    <img src="images/book08.png" alt="">
+                    <p class="book-title">Paper Boat Stories</p>
+                    <p class="book-author">Ruth Meyer</p>
+                    <p class="used-label">(USED)</p>
+                </li>
+
+            </ul>
+
+        </div>
+    </section>
+
+    <section id="visit" class="visit">
+        <div class="section-inner">
+
+            <h2 class="section-title">Visit</h2>
+
+            <div class="visit-content">
+
+                <div class="visit-image">
+                    <img src="images/shop-entrance.png" alt="Bookshop entrance">
+                </div>
+
+                <div class="visit-info">
+                    <p class="visit-name">North Marine Books</p>
+
+                    <p class="visit-address">
+                        12 Marine Street, Yokohama
+                    </p>
+
+                    <p class="visit-hours">
+                        Open 12:00–19:00<br>
+                        Closed on Tuesdays
+                    </p>
+
+                    <p class="visit-access">
+                        3 min walk from Motomachi-Chukagai Station
+                    </p>
+
+                    <a href="#" class="map-link">
+                        <img src="images/icon-map.svg" alt="">
+                        View on Google Maps
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-inner">
+
+            <nav class="footer-nav">
+                <a href="#about">About</a>
+                <a href="#new-books">New Books</a>
+                <a href="#second-shelf">Second Shelf</a>
+                <a href="#visit">Visit</a>
+            </nav>
+
+            <p class="footer-copy">
+                © North Marine Books
+            </p>
+
+        </div>
+    </footer>
+
+    <!-- JSファイル -->
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
